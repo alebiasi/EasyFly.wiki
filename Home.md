@@ -13,3 +13,8 @@ Membri del team:
 Strategia di branching: **Git Feature Branch Workflow**
 
 Definizione di "done":
+* Codice funzionante e rilasciabile 
+* codice testato da ciascun membro del team
+* codice opportunamente commentato
+* documentazione api opportunamente sviluppata e visionata da almeno un altro componente del team 
+* codice committato e distribuito su Sistema di Versioning GitHub
