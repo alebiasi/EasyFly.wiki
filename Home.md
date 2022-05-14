@@ -6,7 +6,7 @@ Membri del team:
 * Francesco Mina - Matricola: 209420 - 
 * Nicola Visonà - Matricola: 209442 - [account github](https://github.com/NicolaVisona)
 
-[Product Backlog (milestone #4)](https://docs.google.com/document/d/1SKCvidsuGlkb8IxOXzmI0lsWVlQNQLt_Nc4zlezyaMY/edit)
+[Product Backlog (milestone #4)](https://docs.google.com/document/d/1SKCvidsuGlkb8IxOXzmI0lsWVlQNQLt_Nc4zlezyaMY/edit)> 
 [Link Sprint Backlog](https://docs.google.com/spreadsheets/d/18Zsf22YQH9RUww7imclFpYJ1_tRtIxuChZe8e-01xak/edit#gid=0)
 
 Strategia di branching: **Git Feature Branch Workflow**
