@@ -2,8 +2,8 @@ Welcome to the EasyFly wiki!
 
 Membri del team:
 * Alessandro Biasi - Matricola: 209355 - [account github](https://github.com/alebiasi)
-* Alberto Ruaro - Matricola: 209929 - [account github](https://github.com/albertor2000)
-* Francesco Mina - Matricola: 209420 - 
+* Alberto Ruaro - Matricola: 209420 - [account github](https://github.com/albertor2000)
+* Francesco Mina - Matricola: 209929 - 
 * Nicola Visonà - Matricola: 209442 - [account github](https://github.com/NicolaVisona)
 
 [Product Backlog (milestone #4)](https://docs.google.com/document/d/1SKCvidsuGlkb8IxOXzmI0lsWVlQNQLt_Nc4zlezyaMY/edit)
