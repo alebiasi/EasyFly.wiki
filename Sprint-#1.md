@@ -3,7 +3,8 @@
 L’obiettivo del primo sprint è quello di fornire un software funzionante il quale implementi almeno le prime 6 user stories che sono state individuate con la milestone #4.
 Queste infatti rappresentano le funzionalità principali, ovvero le più importanti che riteniamo debbano essere implementate.
 
-[Link Sprint Backlog](https://docs.google.com/spreadsheets/d/18Zsf22YQH9RUww7imclFpYJ1_tRtIxuChZe8e-01xak/edit#gid=0)
+**Sprint Backlog**
+[Link](https://docs.google.com/spreadsheets/d/18Zsf22YQH9RUww7imclFpYJ1_tRtIxuChZe8e-01xak/edit#gid=0)
 
 **Sprint Planning:**
 
@@ -12,6 +13,6 @@ Ci siamo poi concentrati sullo sprint 1 più nello specifico, per capire quale f
 Infine, per le user stories prese in considerazione, abbiamo individuato i vari task in modo da poter iniziare fin da subito con i lavori.
 
 **Test cases:**
-[Link test cases file](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
+[Link](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
 
 
