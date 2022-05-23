@@ -11,5 +11,5 @@ Welcome to the EasyFly wiki!
 L’idea principale è quella di realizzare una web application in grado di fornire un servizio completo ad ogni individuo riguardo il contesto aeroportuale nazionale.
 
 **Links:**
-* Apiary: [link](https://app.apiary.io/easyfly/editor)
-* Heroku: [link](https://dashboard.heroku.com/apps/easyfly-is2)
+* Apiary: [link](https://easyflyis2.docs.apiary.io/)
+
