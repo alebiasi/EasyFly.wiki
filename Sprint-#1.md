@@ -1,3 +1,5 @@
+
+***
 **Goal sprint #1:**
 
 L’obiettivo del primo sprint è quello di fornire un software funzionante il quale implementi almeno le prime 6 user stories che sono state individuate con la milestone #4.
@@ -31,6 +33,8 @@ Oltre a questo riteniamo che il product backlog precedentemente sviluppato non n
 
 In questo meeting, al fine di capire come migliorare lo svolgimento del secondo sprint, abbiamo discusso e stilato una lista degli aspetti più rilevanti emersi durante il primo sprint, in relazione al modus operandi “Scrum”.
 
+***
+
 Cosa ha funzionato:
 
 * Testing della user story svolta da una persona differente rispetto a chi l’ha sviluppata.
@@ -45,3 +49,7 @@ Cosa non ha funzionato:
 * Studiarsi e capire bene le lezioni prima di procedere con l’implementazione.
 
 
+
+***
+
+***
