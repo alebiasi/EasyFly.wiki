@@ -1,7 +1,7 @@
 **Organizzazione repository:**
 La repository è così organizzata:
 * Nella cartella "static" sono presenti tutte le pagine html che sono accessibili senza autenticazione.
-* Nella cartella "style" è presente il file css e tutte le immagini inserite nelle pagine html.
+* Nella cartella "style" sono presenti i file css e tutte le immagini inserite nelle pagine html.
 * Nella cartella "app" è presente tutto il codice per il backend suddiviso in documenti diversi in base alla funzionalità.
 * Per ogni sezione del sito per cui è richiesta l'autenticazione dell'utente è stata creata una cartella apposita per l'html.
 
