@@ -11,3 +11,7 @@ Durante questo meeting, abbiamo come prima cosa approfondito le conoscenze di gi
 Ci siamo poi concentrati sullo sprint 1 più nello specifico, per capire quale fosse il relativo goal andando a calcolare la velocity (abbiamo scelto di considerare il 70% della capacità del team come consigliato durante le lezioni).
 Infine, per le user stories prese in considerazione, abbiamo individuato i vari task in modo da poter iniziare fin da subito con i lavori.
 
+**Test cases:**
+[Link test cases file](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
+
+
