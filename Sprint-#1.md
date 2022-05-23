@@ -18,9 +18,7 @@ Infine, per le user stories prese in considerazione, abbiamo individuato i vari 
 
 ***
 
-**Test cases:**
-
-[Link](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
+**Test cases:** [Link](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
 
 ***
 
