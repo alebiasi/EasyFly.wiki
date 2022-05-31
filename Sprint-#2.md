@@ -11,13 +11,11 @@ L’obiettivo del secondo sprint è quello di migliorare alcuni degli aspetti sv
 
 **Sprint Planning:**
 
-Durante questo meeting, successivamente ci siamo occupati di definire il goal del progetto, aiutandoci con gli esempi presentati in classe e discutendone assieme; 
-Ci siamo poi concentrati sullo sprint 1 più nello specifico, per capire quale fosse il relativo goal andando a calcolare la velocity (abbiamo scelto di considerare il 70% della capacità del team come consigliato durante le lezioni).
-Infine, per le user stories prese in considerazione, abbiamo individuato i vari task in modo da poter iniziare fin da subito con i lavori.
+Durante questo meeting, una volta stabilito il goal per questo sprint, ci siamo concentrati nel suddividere le restanti user story nelle corrispettive task, andando così a creare il nuovo documento di sprint backlog; anche in questo caso abbiamo calcolato la velocity, mantenendo il criterio utilizzato nello sprint #1, ovvero considerare il 70% della capacità del team. 
 
 ***
 
-**Test cases:** [Link]()
+**Test cases:** [Link](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
 
 ***
 
