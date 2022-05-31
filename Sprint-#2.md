@@ -1,7 +1,6 @@
 **Goal sprint #2:**
 
-L’obiettivo del primo sprint è quello di fornire un software funzionante il quale implementi almeno le prime 6 user stories che sono state individuate con la milestone #4.
-Queste infatti rappresentano le funzionalità principali, ovvero le più importanti che riteniamo debbano essere implementate.
+L’obiettivo del secondo sprint è quello di migliorare alcuni degli aspetti sviluppati durante lo Sprint #1 e successivamente implementare le restanti funzionalità presenti nelle 6 user story che non erano state prese in considerazione precedentemente.
 
 ***
 
