@@ -15,7 +15,7 @@ Durante questo meeting, una volta stabilito il goal per questo sprint, ci siamo 
 
 ***
 
-**Test cases:** [Link](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=0)
+**Test cases:** [Link](https://docs.google.com/spreadsheets/d/1YGt8UuzOejXrN_dS-sR9TNcs0vMK2zey8K6UtlPz_Vs/edit#gid=534811958)
 
 ***
 
