@@ -1,6 +1,6 @@
 **Diagramma infrastrutturale del deploy finale**
 
-![Web_1920_1](https://user-images.githubusercontent.com/105521025/172354390-2a03cc0c-6f04-4871-bca0-3d2725ad906a.jpg)
+![Web_1920_2](https://user-images.githubusercontent.com/105521025/172356414-1b2e7020-22ba-48e2-a533-c6a6cc5a7ab3.jpg)
 
 ***
 
