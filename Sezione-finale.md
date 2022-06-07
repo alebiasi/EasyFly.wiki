@@ -11,3 +11,4 @@ express, jsonwebtoken, mongoose, nodemailer, formidable, ajax, openlayers
 
 **Conclusioni**
 
+Questo progetto ci ha permesso di imparare come si sviluppa un prodotto software all’interno di un gruppo e come funziona la metodologia agile, in più ci ha dato la possibilità di utilizzare una serie di nuovi strumenti per lo sviluppo di web application, come MongoDB  e node.js. In conclusione è stata una esperienza utile e formativa.
