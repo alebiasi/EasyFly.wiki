@@ -4,7 +4,7 @@
 
 ***
 
-**Stack tecnologico utilizzato**
+**Stack tecnologico utilizzato:**
 express, jsonwebtoken, mongoose, nodemailer, formidable, ajax, openlayers
 
 ***
