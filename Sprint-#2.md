@@ -31,10 +31,10 @@ Abbiamo dunque istanziato nuovamente il prodotto su Heroku e attuato un’ ulter
 
 Durante questo meeting, siamo andati a rivedere passo per passo quello che avevamo scritto nel product backlog, anche al fine di assicurarci che il tutto corrispondesse a quanto effettivamente implementato.
 Ragionando in ottica di un ipotetico sprint #3 abbiamo pensato ad alcune user stories da aggiungere, come ad esempio la possibilità di registrarsi come aeroporto, questo permetterebbe di estendere l’utilizzo della piattaforma che al momento è vincolata a poter essere usata solamente da un unico aeroporto; la conseguenza è un miglioramento di altre funzionalità come la visualizzazione della mappa aeroporto, permettendo all’utente di selezionare la mappa dell’aeroporto in cui si trova o la lista dei voli (dipendente dall’aeroporto in cui ci si trova).
-
+Abbiamo inoltre pensato che in un ipotetico sprint #3 si potrebbe aggiungere l’utilizzo di api esterne alle nostre per l’ottenimento di informazioni relative allo stato dei voli di alcune compagnie, in modo da avere delle informazioni realistiche sulla partenza e arrivo dei voli.
 
 Link al product backlog aggiornato:
-[Product Backlog updated](https://docs.google.com/document/d/1UyDXMHQsrSV21rPP4Gp8VD6-XOom2CA6Arie3wjiaZQ/edit)
+[link](https://docs.google.com/document/d/1UyDXMHQsrSV21rPP4Gp8VD6-XOom2CA6Arie3wjiaZQ/edit)
 
 ***
 
